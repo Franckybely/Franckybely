@@ -1,4 +1,4 @@
-## SCREEN 1 — BRAND + ENGINEERING TOOLKIT
+## 01 / BRAND + ENGINEERING TOOLKIT
 
 # FRANCKYDEVS.
 
@@ -17,7 +17,7 @@ NIYONGABO Belly Franck · Bujumbura, Burundi
 **ENGINEERING TOOLKIT**<br>
 <sub>Technology experience varies by area; this is not a claim of expert-level proficiency.</sub>
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <strong>01 &nbsp; FRONTEND</strong><br>
@@ -78,9 +78,9 @@ NIYONGABO Belly Franck · Bujumbura, Burundi
 
 <p>I engineer web and mobile applications with an emphasis on maintainable architecture, clear domain modeling, secure data handling, and production-ready documentation.</p>
 
-## SCREEN 2 — PROJECTS + PROFESSIONAL CONTACT
+## 02 / PROJECTS + PROFESSIONAL CONTACT
 
-<table>
+<table width="100%">
   <tr>
     <td width="33%" valign="top">
       <h3>01 &nbsp; Formations Pas Cher</h3>
@@ -91,7 +91,7 @@ NIYONGABO Belly Franck · Bujumbura, Burundi
     <td width="33%" valign="top">
       <h3>02 &nbsp; FRANCKYDEVS Portfolio</h3>
       <p>Responsive personal portfolio built with React, TypeScript, and Vite.</p>
-      <p><a href="https://franckydevs-portfolio.vercel.app/"><img src="https://img.shields.io/badge/VISIT_PORTFOLIO-111D31?style=for-the-badge&logo=vercel&logoColor=60A5FA" alt="Visit the live portfolio"></a></p>
+      <p><a href="https://franckydevs-portfolio.vercel.app/">Visit live portfolio</a></p>
       <p><sub>PRIVATE SOURCE REPOSITORY</sub></p>
     </td>
     <td width="34%" valign="top">
@@ -104,7 +104,7 @@ NIYONGABO Belly Franck · Bujumbura, Burundi
   </tr>
 </table>
 
-<table>
+<table width="100%">
   <tr>
     <td width="48%" valign="top">
       <strong>PRIVATE ENGINEERING PROJECTS</strong><br><br>
@@ -117,10 +117,7 @@ NIYONGABO Belly Franck · Bujumbura, Burundi
       Final-year project: <strong>17/20</strong>
     </td>
     <td width="26%" valign="top">
-      <strong>GITHUB · FRANCKYBELY</strong><br>
-      <a href="https://github.com/Franckybely">
-        <img src="https://ghchart.rshah.org/60A5FA/Franckybely" alt="GitHub contribution graph for Franckybely" width="100%">
-      </a>
+      <img src="https://ghchart.rshah.org/60A5FA/Franckybely" alt="GitHub contribution graph" width="100%">
     </td>
   </tr>
 </table>
