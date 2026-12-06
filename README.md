@@ -109,18 +109,6 @@ Companies, recruiters, and collaborators interested in reviewing selected engine
 - Test critical workflows, not implementation details.
 - Treat security and maintainability as product requirements.
 
-## GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/Franckybely">
-    <img src="https://ghchart.rshah.org/60A5FA/Franckybely" alt="Franckybely GitHub contribution chart" width="100%">
-  </a>
-</p>
-
-16 contributions in the last year. GitHub activity also includes 2026 contribution history.
-
-[View contribution activity](https://github.com/Franckybely)
-
 ## Education
 
 **Bachelor's Degree in Software Engineering**
