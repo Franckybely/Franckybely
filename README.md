@@ -10,6 +10,9 @@
 
 NIYONGABO Belly Franck · Bujumbura, Burundi
 
+<a href="https://github.com/settings/appearance"><img src="assets/icons/theme-mode.svg" alt="Sun and moon icon — open GitHub Appearance settings" width="36"></a>
+<a href="https://github.com/settings/appearance">Appearance settings</a>
+
 <p align="center">
   <img src="assets/banner/franckydevs-banner.jpg" alt="FRANCKYDEVS midnight circuit banner" width="100%">
 </p>
@@ -106,18 +109,15 @@ NIYONGABO Belly Franck · Bujumbura, Burundi
 
 <table width="100%">
   <tr>
-    <td width="48%" valign="top">
+    <td width="60%" valign="top">
       <strong>PRIVATE ENGINEERING PROJECTS</strong><br><br>
       My implementation repositories are maintained privately. Source code is not publicly accessible. Recruiters, companies, and collaborators may contact me to request authorized access.
     </td>
-    <td width="26%" valign="top">
+    <td width="40%" valign="top">
       <strong>EDUCATION</strong><br><br>
       Bachelor's Degree in Software Engineering<br>
       Distinction: <strong>15.01/20</strong><br>
       Final-year project: <strong>17/20</strong>
-    </td>
-    <td width="26%" valign="top">
-      <img src="https://ghchart.rshah.org/60A5FA/Franckybely" alt="GitHub contribution graph" width="100%">
     </td>
   </tr>
 </table>
