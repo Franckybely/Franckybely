@@ -11,15 +11,7 @@
 NIYONGABO Belly Franck · Bujumbura, Burundi
 
 <p align="center">
-  <img src="assets/icons/appearance-dark.svg#gh-dark-mode-only" alt="Dark appearance" width="24">
-  <img src="assets/icons/appearance-light.svg#gh-light-mode-only" alt="Light appearance" width="24">
-  <br>
-  <a href="https://github.com/settings/appearance">Choose your GitHub theme</a>
-</p>
-
-<p align="center">
-  <img src="assets/banner/franckydevs-banner.jpg#gh-dark-mode-only" alt="FRANCKYDEVS midnight circuit banner" width="100%">
-  <img src="assets/banner/franckydevs-banner-light.svg#gh-light-mode-only" alt="FRANCKYDEVS light circuit banner" width="100%">
+  <img src="assets/banner/franckydevs-banner.jpg" alt="FRANCKYDEVS midnight circuit banner" width="100%">
 </p>
 
 **ENGINEERING TOOLKIT**<br>
