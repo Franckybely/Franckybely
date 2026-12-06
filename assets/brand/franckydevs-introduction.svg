@@ -10,7 +10,7 @@
     ENGINEERING DIGITAL EXPERIENCES.
   </text>
   <text x="600" y="118" text-anchor="middle" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1">
-    FROM ARCHITECTURE TO PRODUCTION
+    FROM ARCHITECTURE TO PRODUCTION.
   </text>
   <circle cx="52" cy="90" r="5" fill="#60A5FA">
     <animate attributeName="cx" from="52" to="1148" dur="1.8s" fill="freeze"/>
