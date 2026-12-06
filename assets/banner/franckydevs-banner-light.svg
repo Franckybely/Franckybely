@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="666" viewBox="0 0 2000 666" role="img" aria-labelledby="title description">
+  <title id="title">FRANCKYDEVS light theme banner</title>
+  <desc id="description">A light technical circuit banner for the FRANCKYDEVS engineering profile.</desc>
+  <rect width="2000" height="666" fill="#F8FAFC"/>
+  <g fill="none" stroke="#CBD5E1" stroke-width="2">
+    <path d="M0 250h190l42-42h185l52-52h245"/>
+    <path d="M0 300h130l65-65h120l44-44h155l62-62h220"/>
+    <path d="M0 350h250l48-48h135l75-75h145l42-42h180"/>
+    <path d="M0 400h120l54-54h200l48-48h100l75-75h100l56-56h200"/>
+    <path d="M0 450h215l70-70h195l48-48h170l46-46h200"/>
+    <path d="M0 500h145l40-40h180l68-68h180l52-52h245"/>
+  </g>
+  <g fill="#60A5FA">
+    <circle cx="190" cy="250" r="6"/><circle cx="617" cy="156" r="6"/>
+    <circle cx="130" cy="300" r="6"/><circle cx="579" cy="191" r="6"/>
+    <circle cx="250" cy="350" r="6"/><circle cx="743" cy="185" r="6"/>
+    <circle cx="120" cy="400" r="6"/><circle cx="757" cy="167" r="6"/>
+    <circle cx="215" cy="450" r="6"/><circle cx="744" cy="286" r="6"/>
+    <circle cx="145" cy="500" r="6"/><circle cx="658" cy="340" r="6"/>
+  </g>
+</svg>
