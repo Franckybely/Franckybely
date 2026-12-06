@@ -13,6 +13,8 @@ NIYONGABO Belly Franck · Bujumbura, Burundi
 <p align="center">
   <img src="assets/icons/appearance-dark.svg#gh-dark-mode-only" alt="Dark appearance" width="24">
   <img src="assets/icons/appearance-light.svg#gh-light-mode-only" alt="Light appearance" width="24">
+  <br>
+  <a href="https://github.com/settings/appearance">Choose your GitHub theme</a>
 </p>
 
 <p align="center">
